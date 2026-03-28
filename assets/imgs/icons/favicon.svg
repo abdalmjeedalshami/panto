@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Background circle (optional, gives it a badge look) -->
+  <circle cx="256" cy="256" r="240" fill="#F8F3E9" stroke="#D4B8A0" stroke-width="12" />
+  
+  <!-- Stylized chair / furniture element -->
+  <!-- Seat -->
+  <rect x="180" y="280" width="152" height="40" rx="8" fill="#B87C4F" />
+  <!-- Backrest -->
+  <rect x="180" y="200" width="152" height="80" rx="12" fill="#D9A066" />
+  <!-- Chair legs -->
+  <rect x="190" y="320" width="20" height="50" fill="#8B5A2B" />
+  <rect x="302" y="320" width="20" height="50" fill="#8B5A2B" />
+  
+  <!-- Decorative element: a hanging plant / decoration -->
+  <path d="M380 160 L400 200 L360 200 Z" fill="#6A994E" />
+  <path d="M360 200 L400 200 L380 240 Z" fill="#A7C957" />
+  <path d="M370 190 L390 190 L380 210 Z" fill="#F2E8CF" />
+  
+  <!-- Letter "P" integrated subtly in negative space? Instead, add a modern "panto" wordmark or just a simple "P" near the top -->
+  <text x="256" y="150" font-family="'Montserrat', 'Arial', sans-serif" font-size="72" font-weight="bold" text-anchor="middle" fill="#5C3B1F" letter-spacing="4">panto</text>
+</svg>
